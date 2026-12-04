@@ -1,0 +1,12 @@
+{
+  "name": "reposcan",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env backend/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

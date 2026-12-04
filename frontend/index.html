@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="RepoScan inspects public GitHub repositories and produces an evidence-linked audit and improvement checklist.">
+<title>RepoScan: Intelligent GitHub Repository Analysis Using AI and Workflow Automation</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#home" aria-label="RepoScan home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10"/><path d="M12 16v-4h4m8 0h4v4m0 8v4h-4m-8 0h-4v-4M11 20h18m-13-4h8m-8 8h8"/></svg>RepoScan</a>
+<nav aria-label="Main navigation"><a href="#home">New scan</a><a href="#results" id="results-link" hidden>Results</a><a href="#history">History</a></nav>
+<button id="mode" class="quiet" type="button">Light mode</button>
+</div></header>
+<main id="main" class="wrap">
+<section id="home">
+<div class="hero">
+<div><p class="kicker">PUBLIC GITHUB REPOSITORY AUDIT</p><h1>Scan. Understand.<br><span>Improve.</span></h1><p class="lead">Inspect a repository’s structure, documentation and code. Turn the findings into a checklist you can work through.</p></div>
+<form id="scan-form" class="scan-form">
+<h2>Start a repository scan</h2>
+<label for="repo">GitHub repository URL</label>
+<input id="repo" type="url" maxlength="250" placeholder="https://github.com/owner/repository" required>
+<div class="form-actions"><button type="submit" id="start">Scan repository <span aria-hidden="true">→</span></button><button type="button" id="example" class="quiet">Use NovaCrypt</button></div>
+<p>RepoScan samples public source files and shows exactly which ones it reviewed.</p>
+</form>
+</div>
+<div class="home-grid">
+<article><h2>Inspect the evidence</h2><p>Explore analyzed files and check for documentation, tests and automation artifacts.</p></article>
+<article><h2>Prioritize improvements</h2><p>Review categorized findings and track actions in your browser.</p></article>
+<article><h2>Share the results</h2><p>Export a Markdown or JSON report, or save a printable copy as PDF.</p></article>
+</div>
+</section>
+<div id="notice" class="notice" role="status" hidden></div>
+<div id="error" class="error" role="alert" hidden></div>
+<section id="screen" tabindex="-1" hidden></section>
+</main>
+<footer class="wrap">RepoScan · AI-assisted repository assessment</footer>
+<section id="print" hidden aria-hidden="true"></section>
+</body>
+</html>
